@@ -29,7 +29,6 @@ const HeroSection = () => {
                 px: 4,
                 position: "relative",
                 overflow: "hidden",
-
                 background:
                     "linear-gradient(to right, #0f172a, #111827, #111827)",
             }}
@@ -300,17 +299,23 @@ const HeroSection = () => {
                         user-friendly web applications.
                     </Typography>
 
-                    <Stack
+                    {/* <Stack
                         direction="row"
-                        spacing={2}
+                        // spacing={2}
                         sx={{
                             mt: 4,
-
-                            justifyContent: "center",
-
-                            flexWrap: "wrap",
+                            // justifyContent: "center",
+                            // flexWrap: "wrap",
                         }}
                     >
+                    </Stack> */}
+                    <Box sx={{
+                        mt: 4, 
+                        display: "flex",
+                        flexWrap: "wrap",
+                        gap:{xs:2, sm:4},
+                        justifyContent:"center"
+                    }}>
                         {/* DOWNLOAD CV */}
                         <Button
                             component="a"
@@ -386,7 +391,7 @@ const HeroSection = () => {
                         >
                             View Projects
                         </Button>
-                    </Stack>
+                    </Box>
 
                     <SocialLinks />
                 </motion.div>
